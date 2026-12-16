@@ -118,13 +118,13 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <Container
-        maxWidth={"100%"}
+      maxWidth={"fixed"}
         sx={{
-          backgroundColor: theme.palette.background.default,
-          minHeight: "100dvh",
+          bgcolor: theme.palette.background.default,
+          height: "100dvh",
           padding: "0 !important",
           display: "flex",
-          flexDirection:"column"
+          flexDirection: "column",
         }}
       >
         <AppBar position="static">
@@ -157,7 +157,7 @@ function App() {
                 Use Metal Theme
               </MenuItem>
             </Menu>
-            <Typography variant="h1" sx={{ flexGrow: 1 }}>
+            <Typography variant="h3" sx={{ flexGrow: 1 }}>
               DIY Tracker
             </Typography>
             {user ? (
@@ -177,23 +177,30 @@ function App() {
             )}
           </Toolbar>
         </AppBar>
-        <Grid container sx={{ alignItems: "center", justifyContent: "center" }}>
-          <Grid size={"grow"} />
-          <Grid size={{ md: 9, xs: 12 }}>
-            <Typography variant="h2" sx={{ flexGrow: 1, textAlign: "center" }}>
-              {header}
-            </Typography>
+
+        <Box sx={{ padding: ".5rem", overflow: "scroll", flexGrow: 1 }}>
+          <Grid
+            container
+            sx={{ alignItems: "center", justifyContent: "center" }}
+          >
+            <Grid size={"grow"} />
+            <Grid size={{ md: 9, xs: 12 }}>
+              <Typography
+                variant="h3"
+                sx={{ flexGrow: 1, textAlign: "center" }}
+              >
+                {header}
+              </Typography>
+            </Grid>
+            {returnToParentButton()}
           </Grid>
-          {returnToParentButton()}
-        </Grid>
-        {alerts.map((alert) => (
-          <AlertWrapper
-            key={"alert-" + alert.id}
-            severity={alert.severity}
-            message={alert.message}
-          />
-        ))}
-        <Box sx={{flexGrow:1,padding:".5rem",overflow:"scroll"}}>
+          {alerts.map((alert) => (
+            <AlertWrapper
+              key={"alert-" + alert.id}
+              severity={alert.severity}
+              message={alert.message}
+            />
+          ))}
           <Outlet
             context={{
               setUser,
@@ -205,6 +212,23 @@ function App() {
               setAlerts,
             }}
           />
+        </Box>
+        <Box
+          sx={(theme) => ({
+            width: "100%",
+            backgroundColor: theme.palette.primary.main,
+            borderTop:"1px solid black"
+          })}
+        >
+          <Typography
+            align="center"
+            variant="h6"
+            sx={(theme) => ({
+              color: theme.palette.getContrastText(theme.palette.primary.main),
+            })}
+          >
+            &copy; 2026 Nathan Baggs
+          </Typography>
         </Box>
       </Container>
     </ThemeProvider>

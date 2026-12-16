@@ -229,7 +229,7 @@ function ProjectList() {
       />
       <Grid container spacing={2}>
         <Grid size={{ xs: 12, lg: 6 }}>
-          <Typography sx={{ textAlign: "center" }} variant="h3">
+          <Typography sx={{ textAlign: "center" }} variant="h4">
             Projects
           </Typography>
           <TableWrapper
@@ -260,7 +260,7 @@ function ProjectList() {
           />
         </Grid>
         <Grid size={{ xs: 12, lg: 6 }}>
-          <Typography sx={{ textAlign: "center" }} variant="h3">
+          <Typography sx={{ textAlign: "center" }} variant="h4">
             Tools
           </Typography>
           <TableWrapper
