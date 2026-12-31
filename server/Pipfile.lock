@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "a4d745a597a09023f798d13915b8460765c67af71a669d5d427c31ca2e69c250"
+            "sha256": "c357446bd244930f9348a939aa22fc3eb0a4bba0080e57e2ef98aa6d10d5713b"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -540,15 +540,6 @@
             "markers": "python_version >= '3.9'",
             "version": "==2.15.0"
         },
-        "pytest": {
-            "hashes": [
-                "sha256:1088fbde8f2b49d95a549a195707afa7a76a3ce9bcadc26b6d71f0ffda5fe313",
-                "sha256:37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c"
-            ],
-            "index": "pypi",
-            "markers": "python_version >= '3.10'",
-            "version": "==9.1.1"
-        },
         "pytz": {
             "hashes": [
                 "sha256:464303645bafafd72418898368b2429458f709cf1eb6a15372fbcc396b64da63",
@@ -654,5 +645,15 @@
             "version": "==4.1.0"
         }
     },
-    "develop": {}
+    "develop": {
+        "pytest": {
+            "hashes": [
+                "sha256:1088fbde8f2b49d95a549a195707afa7a76a3ce9bcadc26b6d71f0ffda5fe313",
+                "sha256:37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c"
+            ],
+            "index": "pypi",
+            "markers": "python_version >= '3.10'",
+            "version": "==9.1.1"
+        }
+    }
 }
