@@ -26,6 +26,10 @@
     - seeded user "demo" has a single project with 1 task and a few tools based on real data
         - other users will have data that is formatted like real data but is otherwise nonsensical
 
+## Python tests
+
+From the `server` directory, run the unit tests with `pipenv run pytest`.
+
 # Browser Usage
     https://diy-tracker-6llk.onrender.com/
 

@@ -12,7 +12,6 @@ flask-migrate = "*"
 flask-restful = "*"
 importlib-metadata = "*"
 importlib-resources = "*"
-pytest = "*"
 flask-bcrypt = "*"
 flask-jwt-extended = "*"
 werkzeug = "*"
@@ -21,6 +20,7 @@ psycopg2-binary = "*"
 flask-cors = "*"
 
 [dev-packages]
+pytest = "*"
 
 [requires]
 python_version = "3.12"
